@@ -1,0 +1,96 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+*.log
+*.dat
+.DS_Store
+
+# Additional ignore rules (env, media, OS, caches, build)
+# Operating System
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Environment & secrets
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Images & media
+imgs/
+images/
+img/
+shots/
+screenshots/
+media/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.bmp
+*.tiff
+*.avif
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build & runtime outputs
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+.cache/
+.vitest/
+coverage/
+*.tsbuildinfo
+target/
+
+# Python
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+
+# Local databases, caches, tool workspaces & logs
+.pgdata/
+.clerk/
+.taste-skill/
+.tmp/
+tmp/
+*.db
+*.sqlite
+*.sqlite3
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
